@@ -58,6 +58,8 @@ date: 2026-11-29
 * Fixed a crash on Linux to do with the new UI system
 * Fixed a crash on Linux regarding cross-module keyvalues
 
+* Fixed not tracking server list entry by true IP, causing issues where relisting servers that got disconnected did not list quickly
+
 * Disabled Vulkan by default on Windows due to issues
 * Fixed updating status not appearing on launch
 * Fixed game checking for updates twice on launch
