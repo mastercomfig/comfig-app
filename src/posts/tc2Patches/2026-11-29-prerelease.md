@@ -57,3 +57,11 @@ date: 2026-11-29
 
 * Fixed a crash on Linux to do with the new UI system
 * Fixed a crash on Linux regarding cross-module keyvalues
+
+* Disabled Vulkan by default on Windows due to issues
+* Fixed updating status not appearing on launch
+* Fixed game checking for updates twice on launch
+* Added updater window on startup
+* Fixed some issues with some startups failing
+* Fixed some issues with paths on Windows in some cases
+* Fixed logo being draggable
